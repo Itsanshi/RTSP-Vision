@@ -1,0 +1,216 @@
+.overlay-manager {
+  background: #1a1a1a;
+  border-radius: 8px;
+  padding: 0;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.tab-header {
+  display: flex;
+  border-bottom: 1px solid #333;
+}
+
+.tab-button {
+  flex: 1;
+  padding: 15px;
+  background: #2a2a2a;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.tab-button.active {
+  background: #007acc;
+  color: white;
+}
+
+.tab-button:hover:not(.active) {
+  background: #333;
+}
+
+.overlay-list {
+  padding: 20px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #ccc;
+}
+
+.empty-state p {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.overlay-item-card {
+  background: #2a2a2a;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 4px solid #007acc;
+}
+
+.overlay-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.overlay-header h4 {
+  margin: 0;
+  color: #fff;
+  font-size: 16px;
+}
+
+.overlay-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.overlay-actions button {
+  background: #333;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.toggle-btn.visible {
+  background: #4caf50;
+}
+
+.toggle-btn.hidden {
+  background: #666;
+}
+
+.edit-btn {
+  background: #ff9800 !important;
+}
+
+.delete-btn {
+  background: #f44336 !important;
+}
+
+.overlay-info {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #999;
+}
+
+.overlay-type {
+  background: #007acc;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+
+.overlay-preview {
+  font-size: 14px;
+  color: #ccc;
+  font-style: italic;
+}
+
+.overlay-form {
+  padding: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #ccc;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background: #2a2a2a;
+  color: white;
+  font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #007acc;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-group input[type="color"] {
+  width: 60px;
+  height: 35px;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+
+.form-group input[type="range"] {
+  margin-right: 10px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+}
+
+.primary-btn {
+  background: #007acc !important;
+  color: white !important;
+  flex: 1;
+}
+
+.primary-btn:hover {
+  background: #005a9e !important;
+}
+
+.secondary-btn {
+  background: #666 !important;
+  color: white !important;
+  flex: 1;
+}
+
+.secondary-btn:hover {
+  background: #555 !important;
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .overlay-info {
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .overlay-actions {
+    flex-direction: column;
+  }
+}

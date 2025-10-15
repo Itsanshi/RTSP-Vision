@@ -1,0 +1,43 @@
+.overlay-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.overlay-item {
+  position: absolute;
+  user-select: none;
+  word-wrap: break-word;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.overlay-text {
+  text-align: center;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  line-height: 1.2;
+  padding: 4px 8px;
+}
+
+.overlay-image {
+  border-radius: inherit;
+}
+
+.overlay-item.overlay-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay-item.overlay-logo,
+.overlay-item.overlay-image {
+  padding: 0;
+}
+
+.error-text {
+  color: #ff6b6b;
+  font-size: 12px;
+  text-align: center;
+}
